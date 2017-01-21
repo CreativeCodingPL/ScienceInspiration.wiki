@@ -1,4 +1,4 @@
-# Kultura medialabu
+# Sezon 01 :: Kultura medialabu
 
 ## NOWE NARZĘDZIA, NOWE MOŻLIWOŚCI
 Równocześnie deficyt idei – Gibson (przyszłość już tu jest), ale też kres utopii (nostalgia za teraźniejszością z perspektywy ex-hippie Frederica Jamesona)
